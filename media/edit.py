@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 SOURCE_HASHES = {
     "phone": "db8ffd7e16a8af651f6ae15223c117e3aab382ed39ca679fe5b078d3f19ae977",
     "capture": "e1a7d081cee6c2d9e389a382af1e24e9112773e3dd1cccd9204d8d34fcf83ced",
-    "thumbnail": "62cd8ba4e0aaf5eb74cd43433f458cc9530aa02e16acd0dbdbdaf284242910a4",
+    "thumbnail": "2d68dcdfcec6502e4246c28dbf2fd001114e3ee10c26bbc7fda4f565916b7a65",
 }
 
 
@@ -323,6 +323,6 @@ run(
         "+faststart",
         "-progress",
         out / "progress.txt",
-        out / "The-Ninth-Light-360K.mp4",
+        out / "The-Ninth-Light-YouTube.mp4",
     ]
 )

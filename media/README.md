@@ -8,15 +8,15 @@ The film opens on the thumbnail. The Vendex powers up, the 5¼-inch disk comes o
 
 | Picture | Sound | Running time | Size |
 | --- | --- | --- | ---: |
-| 1920×1080, 60000/1001 fps, H.264, Rec. 709 | AAC, 48 kHz, stereo | 4 min 9.516 s · 14,956 frames | 638,815,543 bytes |
+| 1920×1080, 60000/1001 fps, H.264, Rec. 709 | AAC, 48 kHz, stereo | 4 min 9.516 s · 14,956 frames | 638,853,391 bytes |
 
-The original export has SHA-256 `98ba4585042ba4f8238324181d355cf9b83a8832b270b8cc22731df518d8268f`. The editing PC stores the video at `media/video/The-Ninth-Light-360K.mp4`. Git tracks the edit, selected images and thumbnail. A fresh clone requires the two original recordings to render the film.
+The YouTube master has SHA-256 `a459d47282f5402069287799cf4582fd4c987673f57be7e9cdc6d89b48e27bd6`. The editing PC stores the MP4, thumbnail, chapters and captions in `media/video/YouTube/`. Git tracks the edit, selected images and thumbnail. A fresh clone requires the two original recordings to render the film.
 
 ## Sources and timing
 
 - **Phone** · `IMG_1131.MOV`, 4K HLG. The cut keeps the power switch, floppy insertion, DOS commands and physical drive audio. It shortens the two waits for the drive.
 - **Direct capture** · `Roxio-20261226-155504-852757.mp4`. This is the completed 8 MHz V8CAL run from the physical floppy after a power cycle. The edit keeps the original performance, corrects the capture to 4:3 and centers it within the widescreen frame.
-- **Opening artwork** · The PNG is the title source. The 1280×720 JPEG is for the YouTube thumbnail.
+- **Opening artwork** · The 1280×720 thumbnail and the opening frame use the print artwork from the physical disk. The label spans about three quarters of the jacket width, matching the [camera still](stills/label.jpg).
 
 | Film time | Edit |
 | --- | --- |
@@ -26,6 +26,8 @@ The original export has SHA-256 `98ba4585042ba4f8238324181d355cf9b83a8832b270b8c
 | 4:07.097 | Closing fade on the greeting. Source frame 15165 is excluded, along with all subsequent DOS output. |
 
 The room sound fades out before the first direct note. A fixed 9 dB gain raises the level of the captured soundtrack. The music and scene timing inside the demo are unchanged.
+
+The revised master replaces the first 240 frames through the first keyframe after the opening dissolve. The entire AAC stream and all video from 4.004 seconds onward are identical to the original film. The original artwork and edit remain available in the [V8CAL tag](https://github.com/chjmartin2/the-ninth-light/tree/v8cal/media). A complete render from the inputs below will re-encode the full timeline.
 
 ## Recreate the cut
 
