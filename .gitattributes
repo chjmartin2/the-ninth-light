@@ -1,0 +1,19 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.bin binary
+*.IMG binary
+*.COM binary
+*.XTG binary
+*.DAT binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+# Preserve the exact NASM inputs, including their original CRLF bytes.
+Player/*.asm -text diff
+Player/*.inc -text diff
+release/Disk.json -text diff

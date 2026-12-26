@@ -1,0 +1,48 @@
+# Christmas in 360K
+
+[Watch the local film](video/The-Ninth-Light-360K.mp4) · [Thumbnail](thumbnail/Christmas-in-360K.jpg) · [Thumbnail master](thumbnail/Christmas-in-360K-master.png) · [Stills](stills/)
+
+The film opens on the thumbnail. The Vendex powers up, the 5¼-inch disk comes out of its sleeve, and the drive starts reading. As the camera moves in on the CRT, the film dissolves to the direct New CGA capture of the same title screen. The closing card fades to black before the DOS report appears.
+
+## Master
+
+| Picture | Sound | Running time | Size |
+| --- | --- | --- | ---: |
+| 1920×1080, 60000/1001 fps, H.264, Rec. 709 | AAC, 48 kHz, stereo | 4 min 9.516 s · 14,956 frames | 638,815,543 bytes |
+
+The original export has SHA-256 `98ba4585042ba4f8238324181d355cf9b83a8832b270b8cc22731df518d8268f`. The video lives on the editing PC. Git tracks the edit, selected images and thumbnail. A fresh clone requires the two original recordings to render the film.
+
+## Sources and timing
+
+- **Phone** · `IMG_1131.MOV`, 4K HLG. The cut keeps the power switch, floppy insertion, DOS commands and physical drive audio. It shortens the two waits for the drive.
+- **Direct capture** · `Roxio-20261226-155504-852757.mp4`. This is the completed 8 MHz V8CAL run from the physical floppy after a power cycle. The edit keeps the original performance, corrects the capture to 4:3 and centers it within the widescreen frame.
+- **Opening artwork** · The PNG is the title source. The 1280×720 JPEG is for the YouTube thumbnail.
+
+| Film time | Edit |
+| --- | --- |
+| 0:00.000 | Opening artwork, dissolving to the camera at 0:01.602 |
+| 0:43.994 | Direct sound begins under the filmed CRT, starting at source frame 2871 |
+| 0:46.063 | The 46-frame dissolve to the direct picture starts at source frame 2995 |
+| 4:07.097 | Closing fade on the greeting. Source frame 15165 is excluded, along with all subsequent DOS output. |
+
+The room sound fades out before the first direct note. A fixed 9 dB gain raises the level of the captured soundtrack. The music and scene timing inside the demo are unchanged.
+
+## Recreate the cut
+
+Use Python with NumPy and FFmpeg with zscale, tonemap and H.264 encoding. The original export used FFmpeg 7.0.2 and NVENC. Different encoders and drivers may produce different file hashes. Run these commands from the project root on the editing PC. Adjust the first two paths if the originals have moved.
+
+```powershell
+$phone = "$HOME/Downloads/IMG_1131.MOV"
+$capture = "../Roxio Video Captuire USB/captures/Roxio-20261226-155504-852757.mp4"
+$art = "media/thumbnail/Christmas-in-360K-master.png"
+python -B media/edit.py $phone $capture $art build/film --verify
+python -B media/edit.py $phone $capture $art build/film
+```
+
+Use a fresh output directory for each render. Add `--cpu` to use libx264 without an NVIDIA card. The script checks all three input hashes before writing any files.
+
+## Gallery
+
+[The stills index](stills.json) gives the timestamp in seconds in each original recording. The three JPEGs come from the phone. The thirteen PNGs come from the Roxio signal, with the active picture corrected to 1200×900. A direct capture shows the video signal. Only the camera images show the physical display.
+
+Place new CRT photos in [incoming](incoming/). Files there stay local for selection. Keep the originals intact and copy only approved selections to the site gallery.

@@ -1,0 +1,23 @@
+# Reproducible outputs
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+*.lst
+# Camera originals, working edits and video exports
+/media/incoming/*
+!/media/incoming/.gitkeep
+/media/raw/
+/media/edits/
+/media/video/
+/media/exports/
+*.[Mm][Oo][Vv]
+*.[Mm][Pp]4
+*.[Mm][Kk][Vv]
+*.[Aa][Vv][Ii]
+*.m4v
+*.webm
+# Desktop metadata
+.DS_Store
+Thumbs.db
+desktop.ini
