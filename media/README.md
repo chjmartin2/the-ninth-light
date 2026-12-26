@@ -1,6 +1,6 @@
 # Christmas in 360K
 
-[Watch the local film](video/The-Ninth-Light-360K.mp4) · [Thumbnail](thumbnail/Christmas-in-360K.jpg) · [Thumbnail master](thumbnail/Christmas-in-360K-master.png) · [Stills](stills/)
+[Thumbnail](thumbnail/Christmas-in-360K.jpg) · [Thumbnail master](thumbnail/Christmas-in-360K-master.png) · [Stills](stills/)
 
 The film opens on the thumbnail. The Vendex powers up, the 5¼-inch disk comes out of its sleeve, and the drive starts reading. As the camera moves in on the CRT, the film dissolves to the direct New CGA capture of the same title screen. The closing card fades to black before the DOS report appears.
 
@@ -10,7 +10,7 @@ The film opens on the thumbnail. The Vendex powers up, the 5¼-inch disk comes o
 | --- | --- | --- | ---: |
 | 1920×1080, 60000/1001 fps, H.264, Rec. 709 | AAC, 48 kHz, stereo | 4 min 9.516 s · 14,956 frames | 638,815,543 bytes |
 
-The original export has SHA-256 `98ba4585042ba4f8238324181d355cf9b83a8832b270b8cc22731df518d8268f`. The video lives on the editing PC. Git tracks the edit, selected images and thumbnail. A fresh clone requires the two original recordings to render the film.
+The original export has SHA-256 `98ba4585042ba4f8238324181d355cf9b83a8832b270b8cc22731df518d8268f`. The editing PC stores the video at `media/video/The-Ninth-Light-360K.mp4`. Git tracks the edit, selected images and thumbnail. A fresh clone requires the two original recordings to render the film.
 
 ## Sources and timing
 

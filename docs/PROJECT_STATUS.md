@@ -1,6 +1,6 @@
 ## Current Goal
 
-Keep Old and New CGA editions available while preserving the Vendex V8CAL master and Frost performance.
+Offer both CGA editions through the [V8CAL release](https://github.com/chjmartin2/the-ninth-light/releases/tag/v8cal) while preserving the original Vendex master and Frost performance.
 
 ## What Works Now
 
@@ -27,3 +27,4 @@ Keep Old and New CGA editions available while preserving the Vendex V8CAL master
 2026-12-26  Reviewed 27 stills and 26 Live Photos. Shortlisted six JPEGs and two video frames in the local gallery outside Git.
 2026-12-26  Framed the eight gallery picks at the inner bezel, kept the glow and added them to the private preview.
 2026-12-26  Added V8OLD and V8NEW with reproducible builds, matched scene cues and separate NTSC previews.
+2026-12-26  Prepared the public GitHub release with separate Old and New CGA downloads and verified the 1080p film for YouTube.

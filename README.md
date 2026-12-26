@@ -4,18 +4,18 @@
 
 The windows of a snowy village light up, eleven scopes trace the music, and fireworks reflect in a river. The last spiral becomes a Christmas tree. The show runs for about 3 minutes 25 seconds after loading.
 
-[New CGA disk](release/V8NEW.IMG) · [Old CGA disk](release/V8OLD.IMG) · [Player source](Player/electric.asm) · [Hardware notes](docs/HARDWARE.md)
+[Download New CGA](https://github.com/chjmartin2/the-ninth-light/releases/download/v8cal/V8NEW.IMG) · [Download Old CGA](https://github.com/chjmartin2/the-ninth-light/releases/download/v8cal/V8OLD.IMG) · [Player source](Player/electric.asm) · [Hardware notes](docs/HARDWARE.md)
 
 [![Christmas in 360K, a Christmas tree on the Vendex CRT beside the floppy](media/thumbnail/Christmas-in-360K.jpg)](media/README.md)
 
-[Film and edit notes](media/README.md) · [CRT gallery](media/CRT/contact-sheet.png) · [Capture stills](media/stills/) · [Incoming CRT photographs](media/incoming/)
+[Film and edit notes](media/README.md) · [CRT gallery](media/CRT/contact-sheet.png) · [Capture stills](media/stills/)
 
 ## Choose your CGA card
 
 | Composite output | 360K disk | Loose DOS files | Simulated scenes |
 | --- | --- | --- | --- |
-| New CGA, including the filmed Vendex | [V8NEW.IMG](release/V8NEW.IMG) | [DOS](DOS/) | [New CGA preview](media/simulation/new-cga.png) |
-| Old CGA | [V8OLD.IMG](release/V8OLD.IMG) | [Old/DOS](Old/DOS/) | [Old CGA preview](media/simulation/old-cga.png) |
+| New CGA, including the filmed Vendex | [V8NEW.IMG](https://github.com/chjmartin2/the-ninth-light/releases/download/v8cal/V8NEW.IMG) | [DOS](DOS/) | [New CGA preview](media/simulation/new-cga.png) |
+| Old CGA | [V8OLD.IMG](https://github.com/chjmartin2/the-ninth-light/releases/download/v8cal/V8OLD.IMG) | [Old/DOS](Old/DOS/) | [Old CGA preview](media/simulation/old-cga.png) |
 
 The New CGA disk is a byte-for-byte copy of the [V8CAL master](release/V8CAL.IMG). The Old CGA disk uses artwork and effect colors fitted for the earlier composite output. It passed three simulated runs and still needs a test on a physical Old CGA card. Both editions play the same Frost performance with the same scene cues. Choose by CGA revision, regardless of CPU speed.
 
