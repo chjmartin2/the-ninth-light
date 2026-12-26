@@ -13,7 +13,7 @@ The player uses OPL at 388h and Sound Blaster single-cycle DMA. The [DOS configu
 | `SOLSTICE -2` | Lower the sample level 2 dB for this run. The supported range is −6 to +6 dB. |
 | `SOLSTICE /K` | Leave the card mixer settings alone. |
 
-## Evidence from completed runs
+## Physical New CGA runs
 
 | DOS counter | 8 MHz physical floppy | 4.77 MHz |
 | --- | ---: | ---: |
@@ -25,6 +25,20 @@ The player uses OPL at 388h and Sound Blaster single-cycle DMA. The [DOS configu
 | Missed mix jobs | 0 | 0 |
 
 These figures describe individual completed runs. They do not predict how often startup succeeds.
+
+## Old CGA checks
+
+[V8OLD.IMG](../release/V8OLD.IMG) shares V8CAL’s 19 scenes, timing and Frost performance. The two revisions produce different colors from the same dot pattern. The Old CGA edition uses the earlier card’s 80-column artwork, six newly fitted 40-column backgrounds, updated color tables and separate metallic shading for the pipes. All 12 piano poses move the same cells in each edition.
+
+These are simulator results for the Old CGA image. Each run animated every scene, issued 64,375 FM writes and received 791 sample interrupts. No live 80-column video memory accesses were logged during active display. Physical Old CGA output and startup reliability remain unverified.
+
+| Simulated run | Effect updates | Piano changes | Audio mixes | Misses |
+| --- | ---: | ---: | ---: | ---: |
+| 8 MHz, first start | 3,762 | 71 | 395 | 0 |
+| 8 MHz, alternate clock phase | 3,771 | 71 | 395 | 0 |
+| 4.77 MHz | 2,982 | 59 | 395 | 0 |
+
+For a physical check, select the correct image before copying the disk. Confirm the startup banner identifies the expected CGA revision. Watch the opening windows, the bell and pipes, the moving piano hands, the tree and the closing card. Compare the DOS report with the counters above. The update counts can vary with timing.
 
 ## Intermittent animation
 

@@ -1,0 +1,22 @@
+{
+  "bytes": 368640,
+  "sha256": "70ee4ec62f29d7cda2103f475f8aeb7e4c7e01f35c05e84b66339b2b1b867ef5",
+  "files": {
+    "SOLSTICE.COM": {
+      "bytes": 54288,
+      "clusters": 54,
+      "sha256": "be02e9583aecf12cf469e16744e0c9efe06cf28f523051a70b11e0a5f8f9097d"
+    },
+    "MUSIC.XTG": {
+      "bytes": 112647,
+      "clusters": 111,
+      "sha256": "07e32f3414164e508a5dd84375595545e72779195f51536c5832d3712f22858b"
+    },
+    "SHOW.DAT": {
+      "bytes": 184806,
+      "clusters": 181,
+      "sha256": "f8bb3db8e8d68ef0aee5f6e3c1f50aefbf22ca952e7536eaa9ce9ab133c96064"
+    }
+  },
+  "free_bytes": 8192
+}

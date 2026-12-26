@@ -1,11 +1,12 @@
 ## Current Goal
 
-Preserve the December 2026 V8CAL release for the Vendex Headstart Turbo-888-XT with its original New CGA visuals and Frost audio.
+Keep Old and New CGA editions available while preserving the Vendex V8CAL master and Frost performance.
 
 ## What Works Now
 
-- The 368,640-byte disk holds all 19 scenes. The master and rebuilt image have identical SHA-256 hashes.
-- The 8 MHz physical floppy run completed all 71 piano changes and all 395 mixes without a miss. A 4.77 MHz run reached 65 piano changes and completed all 395 mixes.
+- V8NEW matches V8CAL byte for byte. V8OLD uses separate composite artwork. Both 360 KiB images rebuild exactly with 8 KiB free.
+- All 19 scenes moved in three Old CGA simulations at 8 and 4.77 MHz. All 395 mixes completed in each run.
+- The New CGA 8 MHz physical floppy run completed all 71 piano changes and all 395 mixes without a miss. A 4.77 MHz run reached 65 piano changes and completed all 395 mixes.
 - The 1080p film combines the Vendex power-up and disk insertion with the final 8 MHz physical floppy capture. The greeting fades to black before DOS returns.
 - The gallery holds 13 direct captures and 3 camera stills. A second render with the saved edit reproduced the original MP4 byte for byte.
 
@@ -15,10 +16,14 @@ Preserve the December 2026 V8CAL release for the Vendex Headstart Turbo-888-XT w
 
 ## Next Release / Open Blockers
 
+- The Old CGA disk needs physical verification. See [test results](HARDWARE.md).
 - Intermittent 80×100 animation startup failure remains a known issue. The release retains this behavior. Retrying can help.
-- Keep the website draft private until the owner supplies additional CRT photographs in media/incoming/ and approves the gallery.
+- The [eight approved views](../media/CRT/contact-sheet.png) and the earlier CRT title share the same tight framing. Website publication awaits approval of the updated draft.
 
 ## Direction Changes
 
 2026-12-26  Released the frozen V8CAL image unchanged and documented the intermittent startup issue.
 2026-12-26  Finished the film and held website publication for additional CRT photographs.
+2026-12-26  Reviewed 27 stills and 26 Live Photos. Shortlisted six JPEGs and two video frames in the local gallery outside Git.
+2026-12-26  Framed the eight gallery picks at the inner bezel, kept the glow and added them to the private preview.
+2026-12-26  Added V8OLD and V8NEW with reproducible builds, matched scene cues and separate NTSC previews.

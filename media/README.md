@@ -45,4 +45,8 @@ Use a fresh output directory for each render. Add `--cpu` to use libx264 without
 
 [The stills index](stills.json) gives the timestamp in seconds in each original recording. The three JPEGs come from the phone. The thirteen PNGs come from the Roxio signal, with the active picture corrected to 1200×900. A direct capture shows the video signal. Only the camera images show the physical display.
 
+The [CRT contact sheet](CRT/contact-sheet.png) shows the eight selected gallery views. The [title](CRT/title/crt-title.png) uses the same inner-bezel framing. [Framing notes](CRT/framing.json) identify the sources and corners.
+
+The [Old CGA](simulation/old-cga.png) and [New CGA](simulation/new-cga.png) previews each show one field from every scene, in playback order. The simulator recorded the 8 MHz player’s video signal. Each preview uses the corresponding NTSC color model. The actual CRT photographs show New CGA.
+
 Place new CRT photos in [incoming](incoming/). Files there stay local for selection. Keep the originals intact and copy only approved selections to the site gallery.

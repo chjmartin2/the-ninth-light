@@ -17,3 +17,7 @@
 Player/*.asm -text diff
 Player/*.inc -text diff
 release/Disk.json -text diff
+
+Old/Player/*.asm -text diff
+Old/Player/*.inc -text diff
+release/Old.json -text diff
